@@ -1,0 +1,1518 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageClass xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <ParentGroup />
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Default</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Pipes.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{17e4abc2-7dd9-48a0-a128-f567771ce88b}-Pipes.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\Windows\Pipes.dll</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Blue3Wide">
+        <ParentGroup />
+        <DisplayName>Blue3Wide</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Blue3Wide</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\myPipes.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{db04b026-eecf-434c-b23a-9b8250ed8323}-myPipes.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\myPipes.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Sounds\Pipes.GameOver.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3e526588-4daa-453e-80cb-7c00b9a6778d}-Pipes.GameOver.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Sounds\Pipes.GameOver.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Sounds\Pipes.Won.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0e7311ff-80e1-4d76-abcc-b3b72d695ddc}-Pipes.Won.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Sounds\Pipes.Won.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\background.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{247ea37b-2c74-4d03-9635-09cb8d69c708}-background.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\background.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\background_focus.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7397a74a-5eef-4750-98b7-9bb041f2882b}-background_focus.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\background_focus.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\cursor0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f00e76de-5775-4ddb-a2f1-f2e66eab39da}-cursor0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\cursor0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\cursor1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8f7dd60f-6705-4500-895e-1a17dfdeac51}-cursor1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\cursor1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\cursor2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b636b4b3-793c-41c8-9315-852564c1d20b}-cursor2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\cursor2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\cursor3.PNG</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f74c0503-95de-4083-8ef2-a94197f0f7a5}-cursor3.PNG</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\cursor3.PNG</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0c3aef67-73c4-4305-bccf-fd74a4cab4d3}-pipe_green_1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_10.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{55986027-b09e-4701-8f18-c42b8e739d5b}-pipe_green_10.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_10.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_11.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{13bcdea1-4fbd-46ac-acef-4a203deabfb7}-pipe_green_11.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_11.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_12.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e4435c96-5239-4afc-8827-7cf62acdbb92}-pipe_green_12.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_12.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_13.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fdefe5cd-8430-4740-a3af-cb69379d4f8f}-pipe_green_13.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_13.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_14.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5f2d13e2-5f2b-4a20-bf2f-f1d94bf4a880}-pipe_green_14.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_14.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_15.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{100ab6ff-9db9-4ef2-a930-729480f3255b}-pipe_green_15.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_15.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bf324fd6-02f4-45a5-9c31-301c95e4dd34}-pipe_green_2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{472f6b69-0480-4c2e-af4d-f3f2c8209c78}-pipe_green_3.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{02860fa2-bf68-4714-b00a-acf22fceed18}-pipe_green_4.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_5.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a335977b-0194-401e-9f13-387827921c90}-pipe_green_5.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_5.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{842393b6-0574-4db7-a3ab-19fc2dec3eee}-pipe_green_6.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_7.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9673b156-fe27-4eab-afbe-d97a2f42ce54}-pipe_green_7.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_7.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_8.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{75d7ab83-5a34-4b5a-9d66-758bec573ca6}-pipe_green_8.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_8.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_9.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3b64f847-b106-41d2-bb39-21cbf0ddf291}-pipe_green_9.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_9.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2a6462eb-6d91-431a-827b-09ea2ca7f930}-pipe_red_1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_10.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5fc350a9-8e8e-4629-8600-a62f1f7144b1}-pipe_red_10.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_10.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_11.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bd1993cf-d84f-4bd1-a4cb-e614b151e859}-pipe_red_11.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_11.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_12.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{932737fa-26b8-4b91-93d5-bddafa3e57f9}-pipe_red_12.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_12.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_13.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a1876b78-53a5-4f5c-83ba-06a0606078b3}-pipe_red_13.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_13.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_14.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{de044e01-a239-42fd-bfa1-93bd76a149bf}-pipe_red_14.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_14.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_15.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1396891c-e2b6-44ea-b38d-d3387e865c72}-pipe_red_15.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_15.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3c94c6b6-f92f-4b08-bed6-a9a07bd1a797}-pipe_red_2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c8cc8437-fe00-4372-a168-f718361ec4ee}-pipe_red_3.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3ceb3a1a-be03-48b6-acb8-69cf43485ac3}-pipe_red_4.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_5.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2e5d285a-10c0-4d44-9cc7-bf83f1712cce}-pipe_red_5.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_5.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3b7e07d4-5e35-458c-817d-23079c854d35}-pipe_red_6.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_7.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2f08ad13-05c6-4c0c-90e3-5f75cebfb5fa}-pipe_red_7.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_7.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_8.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8445304b-e3c8-4df6-8429-88022886aead}-pipe_red_8.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_8.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_9.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4d366c16-a567-4874-9896-e2cd1fc58b1e}-pipe_red_9.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_9.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\hover_pipes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3032b28d-a85a-43ef-90d0-0812a3ac1d86}-hover_pipes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\hover_pipes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Sounds\Pipes.Beep.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b5662bfa-2e2a-43cd-ac35-907112bdbbe3}-Pipes.Beep.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Sounds\Pipes.Beep.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{91ea5b7a-6db6-49b7-8d93-142ac087989b}-pipe_green_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{437b18b9-c233-4a83-a46e-eb2eb30c3e3c}-pipe_red_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_0.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Blue3">
+        <DisplayName>Blue3</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Blue3</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\myPipes.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a8242023-4d83-442b-8bc4-c976ca18971e}-myPipes.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\myPipes.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Sounds\Pipes.Beep.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{dbb96af5-bbb9-4fe1-a558-8d85d82a0f68}-Pipes.Beep.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Sounds\Pipes.Beep.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Sounds\Pipes.GameOver.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6d501bc2-e16d-4125-9391-0f4de080c7cc}-Pipes.GameOver.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Sounds\Pipes.GameOver.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Sounds\Pipes.Won.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7e74a0e3-a20a-4c3e-b0ea-b8c53979bf4a}-Pipes.Won.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Sounds\Pipes.Won.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\hover_pipes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9ebcae57-cca4-4b73-a172-393930537a0c}-hover_pipes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\hover_pipes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\background.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f92e7249-0c7b-4113-8da5-ba5dbd2aa41c}-background.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\background.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\background_focus.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d3eb8a1b-ad3d-4644-9570-2c7ac44e0745}-background_focus.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\background_focus.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\cursor0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{292fb027-2dc8-4b9b-bbbf-72428b6b945a}-cursor0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\cursor0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\cursor1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{46e82011-3d70-4321-b56c-b02cd15cdadf}-cursor1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\cursor1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\cursor2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8b01565c-7a4b-43a1-8914-97c36d1829b2}-cursor2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\cursor2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\cursor3.PNG</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0fa55e9e-35e7-467d-8b6e-2d9edb63ddcb}-cursor3.PNG</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\cursor3.PNG</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{97754925-1388-42c6-8182-9022aacaa169}-pipe_green_1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_10.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d5fc3013-3a60-414d-83a3-03854d34ca12}-pipe_green_10.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_10.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_11.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{99d35433-a5cb-4e42-8856-c5bd5f0a4ab1}-pipe_green_11.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_11.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_12.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{94e78a7a-751d-49d3-910d-91a8f38a4bd2}-pipe_green_12.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_12.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_13.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{13132166-e006-47b7-bd7f-562ab2fe3971}-pipe_green_13.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_13.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_14.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bb2bcead-d646-4763-ac88-0c5ffb815a5f}-pipe_green_14.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_14.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_15.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0c797f3f-c965-49ab-8de0-0f1424b6c863}-pipe_green_15.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_15.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{018da9e3-9258-4b6b-ab88-663588640774}-pipe_green_2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1e0918c1-71eb-41af-a224-b63beea70874}-pipe_green_3.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7cd881b5-3d92-4910-83a5-35bda0b445d4}-pipe_green_4.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_5.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{74f637d4-26a2-4ad4-8a60-c31a89bb00e0}-pipe_green_5.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_5.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d6dbb524-f788-4552-9dee-c870eeef0e6b}-pipe_green_6.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_7.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e97fe70e-f467-48e0-8220-58a08fdf3656}-pipe_green_7.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_7.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_8.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{96dd9952-b056-42b2-be04-a89702fed6b5}-pipe_green_8.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_8.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_9.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{94ec5329-b524-46a7-b0a3-0770eceaa44b}-pipe_green_9.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_9.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0615e36f-a309-4062-9d10-293980c75fd9}-pipe_red_1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_10.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4062ab98-93e9-4747-861e-1211c7ebadec}-pipe_red_10.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_10.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_11.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4c74c9ba-0577-436e-87f5-a05dc680f2a8}-pipe_red_11.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_11.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_12.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1fcbc119-c174-4ef6-9880-2b1e84477980}-pipe_red_12.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_12.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_13.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3f11e2b9-2a27-4268-a4e6-5278de303b42}-pipe_red_13.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_13.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_14.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f1b8cb18-357f-4b7f-bb01-a6fd257bc2b2}-pipe_red_14.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_14.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_15.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{aed81148-b564-4c24-a8de-7adb5a0e56b6}-pipe_red_15.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_15.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{36060fa7-0e5b-44e7-b377-e70825a21f29}-pipe_red_2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{da0454f7-2fd4-420b-aac9-27caa652f9de}-pipe_red_3.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fbf8f971-d467-476a-a5c5-bd1d2fb3eb04}-pipe_red_4.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_5.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d4d705fc-7552-44ab-afc1-2c4ffdb38a09}-pipe_red_5.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_5.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7366dcc6-a22b-4da0-94ce-67b20abe92c1}-pipe_red_6.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_7.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2b322683-a014-47c1-9d06-f1b372753b90}-pipe_red_7.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_7.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_8.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{68107b98-aea9-4ae9-859b-e1a3b521bc1a}-pipe_red_8.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_8.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_9.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2451d015-8d42-4a66-b1fe-5c6f56f6d69c}-pipe_red_9.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_9.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{86ece09a-355c-4c21-a0ec-d0718ac58621}-pipe_green_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9c7e6035-797a-49cb-8f88-fe8940711118}-pipe_red_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_0.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="71b36a75-ed72-4e5e-b742-5b41c54de4cb" Name="Welcome Screen" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value>MyPipes-Install.png</Value>
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="0ae87794-4638-4df8-b93b-7f40e7c85bd7" Name="Install Section" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="28fbb2cc-393f-433c-b11e-a5601d927d4c" Name="Setup Complete" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value>MyPipes-Install.png</Value>
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value />
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="ConfigurePlugin" ActionType="ConfigurePlugin" ConditionGroup="" Condition="None">
+              <Params>
+                <Items>
+                  <SectionParam Name="Path to plugin">
+                    <Value>%Plugins%\Windows\Pipes.dll</Value>
+                    <ValueType>Template</ValueType>
+                    <Description>Path to the plugin like 
+ %Plugins%\Windows\plugin.dll</Description>
+                  </SectionParam>
+                </Items>
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message />
+        <Name>MediaPortal</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items>
+      <PluginDependencyItem AssemblyName="Pipes.dll">
+        <CompatibleVersion>
+          <Items>
+            <CompatibleVersionItem>
+              <MinRequiredVersion>1.39.0.0</MinRequiredVersion>
+              <DesignedForVersion>1.39.0.0</DesignedForVersion>
+            </CompatibleVersionItem>
+          </Items>
+        </CompatibleVersion>
+        <SubSystemsUsed>
+          <Items />
+        </SubSystemsUsed>
+      </PluginDependencyItem>
+    </Items>
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>MyPipes</Name>
+    <Id>6d26cd8b-06df-4d42-bff0-480766467462</Id>
+    <Author>Oren Chapo</Author>
+    <HomePage />
+    <ForumPage>http://forum.team-mediaportal.com/mediaportal-plugins-47/plugin-mypipes-puzzle-game-88706/</ForumPage>
+    <UpdateUrl>https://mp-plugins.svn.sourceforge.net/svnroot/mp-plugins/trunk/plugins/MyPipes/Installer/update.xml</UpdateUrl>
+    <Version>
+      <Major>0</Major>
+      <Minor>1</Minor>
+      <Build>0</Build>
+      <Revision>2</Revision>
+    </Version>
+    <ExtensionDescription>An addictive puzzle game. Rotate the pipe segments to connect all the pieces. Features multiple levels, a timed game, randomly generated puzzles, and auto save and resume. Easy to learn… and yes, every puzzle can be solved.
+
+
+
+Based on source code by Michael Kerley (http://www.michaelkerley.net/wp/pipes-j2me/) and Bavarian's "ClickMania" MediaPortal plugin.</ExtensionDescription>
+    <VersionDescription>* Relaxed time limit calculation * Confirm dialog before starting new game * New sound effects</VersionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation>https://mp-plugins.svn.sourceforge.net/svnroot/mp-plugins/trunk/plugins/MyPipes/Installer/MyPipes.mpe1</OnlineLocation>
+    <ReleaseDate>2026-12-16T01:36:21.9740324+01:00</ReleaseDate>
+    <Tags>game,games,puzzle,pipes</Tags>
+    <PlatformCompatibility>x86</PlatformCompatibility>
+    <Location>C:\OpenCode\SPlugins\src\MyPipes\Installer\MyPipes.mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value>..\Pipes\MyPipesEnabled.png</Value>
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value />
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If have .exe extension the will be executed
+ If have .dll extension used like MP plugin configuration</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value>http://forum.team-mediaportal.com/attachments/mediaportal-plugins-47/70628d1288544507-plugin-mypipes-puzzle-game-mypipes-18-46-15.png;http://forum.team-mediaportal.com/attachments/mediaportal-plugins-47/70629d1288544507-plugin-mypipes-puzzle-game-mypipes-18-48-41.png</Value>
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>NO</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <UniqueFileList>
+    <Items>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Pipes.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{17e4abc2-7dd9-48a0-a128-f567771ce88b}-Pipes.dll</ZipFileName>
+        <DestinationFilename>%Plugins%\Windows\Pipes.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\myPipes.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{db04b026-eecf-434c-b23a-9b8250ed8323}-myPipes.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\myPipes.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Sounds\Pipes.GameOver.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3e526588-4daa-453e-80cb-7c00b9a6778d}-Pipes.GameOver.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Sounds\Pipes.GameOver.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Sounds\Pipes.Won.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0e7311ff-80e1-4d76-abcc-b3b72d695ddc}-Pipes.Won.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Sounds\Pipes.Won.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\background.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{247ea37b-2c74-4d03-9635-09cb8d69c708}-background.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\background.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\background_focus.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7397a74a-5eef-4750-98b7-9bb041f2882b}-background_focus.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\background_focus.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\cursor0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f00e76de-5775-4ddb-a2f1-f2e66eab39da}-cursor0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\cursor0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\cursor1.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8f7dd60f-6705-4500-895e-1a17dfdeac51}-cursor1.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\cursor1.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\cursor2.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b636b4b3-793c-41c8-9315-852564c1d20b}-cursor2.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\cursor2.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\cursor3.PNG</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f74c0503-95de-4083-8ef2-a94197f0f7a5}-cursor3.PNG</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\cursor3.PNG</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_1.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0c3aef67-73c4-4305-bccf-fd74a4cab4d3}-pipe_green_1.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_1.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_10.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{55986027-b09e-4701-8f18-c42b8e739d5b}-pipe_green_10.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_10.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_11.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{13bcdea1-4fbd-46ac-acef-4a203deabfb7}-pipe_green_11.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_11.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_12.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e4435c96-5239-4afc-8827-7cf62acdbb92}-pipe_green_12.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_12.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_13.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fdefe5cd-8430-4740-a3af-cb69379d4f8f}-pipe_green_13.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_13.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_14.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5f2d13e2-5f2b-4a20-bf2f-f1d94bf4a880}-pipe_green_14.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_14.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_15.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{100ab6ff-9db9-4ef2-a930-729480f3255b}-pipe_green_15.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_15.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_2.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bf324fd6-02f4-45a5-9c31-301c95e4dd34}-pipe_green_2.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_2.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_3.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{472f6b69-0480-4c2e-af4d-f3f2c8209c78}-pipe_green_3.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_3.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_4.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{02860fa2-bf68-4714-b00a-acf22fceed18}-pipe_green_4.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_4.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_5.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a335977b-0194-401e-9f13-387827921c90}-pipe_green_5.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_5.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_6.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{842393b6-0574-4db7-a3ab-19fc2dec3eee}-pipe_green_6.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_6.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_7.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9673b156-fe27-4eab-afbe-d97a2f42ce54}-pipe_green_7.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_7.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_8.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{75d7ab83-5a34-4b5a-9d66-758bec573ca6}-pipe_green_8.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_8.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_9.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3b64f847-b106-41d2-bb39-21cbf0ddf291}-pipe_green_9.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_9.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_1.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2a6462eb-6d91-431a-827b-09ea2ca7f930}-pipe_red_1.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_1.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_10.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5fc350a9-8e8e-4629-8600-a62f1f7144b1}-pipe_red_10.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_10.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_11.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bd1993cf-d84f-4bd1-a4cb-e614b151e859}-pipe_red_11.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_11.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_12.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{932737fa-26b8-4b91-93d5-bddafa3e57f9}-pipe_red_12.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_12.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_13.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a1876b78-53a5-4f5c-83ba-06a0606078b3}-pipe_red_13.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_13.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_14.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{de044e01-a239-42fd-bfa1-93bd76a149bf}-pipe_red_14.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_14.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_15.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{1396891c-e2b6-44ea-b38d-d3387e865c72}-pipe_red_15.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_15.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_2.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3c94c6b6-f92f-4b08-bed6-a9a07bd1a797}-pipe_red_2.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_2.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_3.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c8cc8437-fe00-4372-a168-f718361ec4ee}-pipe_red_3.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_3.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_4.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3ceb3a1a-be03-48b6-acb8-69cf43485ac3}-pipe_red_4.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_4.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_5.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2e5d285a-10c0-4d44-9cc7-bf83f1712cce}-pipe_red_5.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_5.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_6.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3b7e07d4-5e35-458c-817d-23079c854d35}-pipe_red_6.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_6.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_7.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2f08ad13-05c6-4c0c-90e3-5f75cebfb5fa}-pipe_red_7.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_7.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_8.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8445304b-e3c8-4df6-8429-88022886aead}-pipe_red_8.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_8.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_9.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4d366c16-a567-4874-9896-e2cd1fc58b1e}-pipe_red_9.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_9.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\hover_pipes.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3032b28d-a85a-43ef-90d0-0812a3ac1d86}-hover_pipes.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\hover_pipes.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Sounds\Pipes.Beep.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b5662bfa-2e2a-43cd-ac35-907112bdbbe3}-Pipes.Beep.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Sounds\Pipes.Beep.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_green_0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{91ea5b7a-6db6-49b7-8d93-142ac087989b}-pipe_green_0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_green_0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\release\Skin\Blue3Wide\Media\Pipes\pipe_red_0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{437b18b9-c233-4a83-a46e-eb2eb30c3e3c}-pipe_red_0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\Media\Pipes\pipe_red_0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\myPipes.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a8242023-4d83-442b-8bc4-c976ca18971e}-myPipes.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\myPipes.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Sounds\Pipes.Beep.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{dbb96af5-bbb9-4fe1-a558-8d85d82a0f68}-Pipes.Beep.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Sounds\Pipes.Beep.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Sounds\Pipes.GameOver.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6d501bc2-e16d-4125-9391-0f4de080c7cc}-Pipes.GameOver.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Sounds\Pipes.GameOver.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Sounds\Pipes.Won.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7e74a0e3-a20a-4c3e-b0ea-b8c53979bf4a}-Pipes.Won.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Sounds\Pipes.Won.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\hover_pipes.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9ebcae57-cca4-4b73-a172-393930537a0c}-hover_pipes.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\hover_pipes.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\background.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f92e7249-0c7b-4113-8da5-ba5dbd2aa41c}-background.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\background.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\background_focus.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d3eb8a1b-ad3d-4644-9570-2c7ac44e0745}-background_focus.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\background_focus.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\cursor0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{292fb027-2dc8-4b9b-bbbf-72428b6b945a}-cursor0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\cursor0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\cursor1.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{46e82011-3d70-4321-b56c-b02cd15cdadf}-cursor1.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\cursor1.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\cursor2.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8b01565c-7a4b-43a1-8914-97c36d1829b2}-cursor2.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\cursor2.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\cursor3.PNG</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0fa55e9e-35e7-467d-8b6e-2d9edb63ddcb}-cursor3.PNG</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\cursor3.PNG</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_1.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{97754925-1388-42c6-8182-9022aacaa169}-pipe_green_1.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_1.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_10.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d5fc3013-3a60-414d-83a3-03854d34ca12}-pipe_green_10.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_10.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_11.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{99d35433-a5cb-4e42-8856-c5bd5f0a4ab1}-pipe_green_11.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_11.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_12.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{94e78a7a-751d-49d3-910d-91a8f38a4bd2}-pipe_green_12.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_12.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_13.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{13132166-e006-47b7-bd7f-562ab2fe3971}-pipe_green_13.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_13.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_14.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bb2bcead-d646-4763-ac88-0c5ffb815a5f}-pipe_green_14.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_14.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_15.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0c797f3f-c965-49ab-8de0-0f1424b6c863}-pipe_green_15.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_15.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_2.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{018da9e3-9258-4b6b-ab88-663588640774}-pipe_green_2.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_2.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_3.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{1e0918c1-71eb-41af-a224-b63beea70874}-pipe_green_3.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_3.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_4.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7cd881b5-3d92-4910-83a5-35bda0b445d4}-pipe_green_4.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_4.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_5.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{74f637d4-26a2-4ad4-8a60-c31a89bb00e0}-pipe_green_5.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_5.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_6.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d6dbb524-f788-4552-9dee-c870eeef0e6b}-pipe_green_6.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_6.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_7.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e97fe70e-f467-48e0-8220-58a08fdf3656}-pipe_green_7.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_7.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_8.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{96dd9952-b056-42b2-be04-a89702fed6b5}-pipe_green_8.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_8.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_9.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{94ec5329-b524-46a7-b0a3-0770eceaa44b}-pipe_green_9.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_9.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_1.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0615e36f-a309-4062-9d10-293980c75fd9}-pipe_red_1.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_1.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_10.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4062ab98-93e9-4747-861e-1211c7ebadec}-pipe_red_10.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_10.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_11.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4c74c9ba-0577-436e-87f5-a05dc680f2a8}-pipe_red_11.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_11.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_12.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{1fcbc119-c174-4ef6-9880-2b1e84477980}-pipe_red_12.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_12.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_13.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3f11e2b9-2a27-4268-a4e6-5278de303b42}-pipe_red_13.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_13.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_14.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f1b8cb18-357f-4b7f-bb01-a6fd257bc2b2}-pipe_red_14.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_14.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_15.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{aed81148-b564-4c24-a8de-7adb5a0e56b6}-pipe_red_15.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_15.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_2.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{36060fa7-0e5b-44e7-b377-e70825a21f29}-pipe_red_2.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_2.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_3.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{da0454f7-2fd4-420b-aac9-27caa652f9de}-pipe_red_3.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_3.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_4.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fbf8f971-d467-476a-a5c5-bd1d2fb3eb04}-pipe_red_4.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_4.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_5.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d4d705fc-7552-44ab-afc1-2c4ffdb38a09}-pipe_red_5.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_5.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_6.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7366dcc6-a22b-4da0-94ce-67b20abe92c1}-pipe_red_6.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_6.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_7.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2b322683-a014-47c1-9d06-f1b372753b90}-pipe_red_7.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_7.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_8.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{68107b98-aea9-4ae9-859b-e1a3b521bc1a}-pipe_red_8.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_8.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_9.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2451d015-8d42-4a66-b1fe-5c6f56f6d69c}-pipe_red_9.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_9.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_green_0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{86ece09a-355c-4c21-a0ec-d0718ac58621}-pipe_green_0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_green_0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Release\Skin\Blue3\Media\Pipes\pipe_red_0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9c7e6035-797a-49cb-8f88-fe8940711118}-pipe_red_0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Pipes\pipe_red_0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="true" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>MyPipes-Install.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{80488672-914b-4ca3-a8d3-ebbf2287d225}-MyPipes-Install.png</ZipFileName>
+        <DestinationFilename />
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="true" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Pipes\MyPipesEnabled.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2e6d64d3-8324-41a6-8877-13f3c0ff97d2}-MyPipesEnabled.png</ZipFileName>
+        <DestinationFilename />
+      </FileItem>
+    </Items>
+  </UniqueFileList>
+  <ProjectSettings>
+    <FolderGroups>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{ba5a94fb-8980-4869-a233-afabdbecb01d}-</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3Wide\</DestinationFilename>
+        <Folder>..\release\Skin\Blue3Wide</Folder>
+        <Group>Blue3Wide</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{c28cd163-602f-4d50-9f85-450c95ebb613}-</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\</DestinationFilename>
+        <Folder>..\Release\Skin\Blue3</Folder>
+        <Group>Blue3</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+    </FolderGroups>
+    <ProjectFilename>MyPipes_localbuild.xmp2</ProjectFilename>
+    <UpdatePath1>C:\DEV\MediaPortal\MyPipes\Installer\update.xml</UpdatePath1>
+    <UpdatePath2 />
+    <UpdatePath3 />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>

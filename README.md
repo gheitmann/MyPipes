@@ -24,6 +24,7 @@ msbuild Pipes/Pipes.csproj /t:Rebuild /p:Configuration=Release /p:Platform=AnyCP
 ## Status
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
+* 0.1.0.3: replaced legacy Blue3 `font16` with `TitanLight16` in the Titan skin XML
 * window 426144 opens and renders the 3x2 pipe board, tile cursor, level/moves/score panel in the MediaPortal 1.39 Titan test client
 * package passes release preflight and portable client smoke test
 

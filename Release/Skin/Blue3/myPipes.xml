@@ -220,7 +220,7 @@
         <nextblocky>368</nextblocky>
         <texture>Pipes\background.png</texture>
         <texturefocus>Pipes\background_focus.png</texturefocus>
-        <font>font16</font>
+        <font>TitanLight16</font>
         <textcolor>ffffffff</textcolor>
         <onback>2</onback>
       </control>

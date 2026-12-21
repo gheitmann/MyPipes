@@ -95,12 +95,12 @@
   <ItemGroup>
     <Reference Include="Core, Version=1.0.2590.13808, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\MediaPortalSVN\mediaportal\xbmc\bin\Release\Core.dll</HintPath>
+      <HintPath>..\..\..\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Dialogs, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\MediaPortalSVN\mediaportal\xbmc\bin\Release\plugins\Windows\Dialogs.dll</HintPath>
+      <HintPath>..\..\..\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Dialogs.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Microsoft.DirectX">
@@ -130,7 +130,7 @@
     </Reference>
     <Reference Include="Utils, Version=1.0.2590.13806, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\MediaPortalSVN\mediaportal\xbmc\bin\Release\Utils.dll</HintPath>
+      <HintPath>..\..\..\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath>
       <Private>False</Private>
     </Reference>
   </ItemGroup>

@@ -1,0 +1,4142 @@
+{
+  "name": "MyPipes",
+  "id": "6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b",
+  "version": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "author": "gheitmann",
+  "homepage": "https://github.com/gheitmann/MyPipes",
+  "forum_page": "https://github.com/gheitmann/MyPipes",
+  "description": "Pipes puzzle game plugin for MediaPortal 1.39.",
+  "release_date": "2026-12-23T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{69b248cf-3f3f-4b77-84e8-5d6850e15306}-Pipes.dll",
+      "dest": "%Plugins%\\Windows\\Pipes.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{4339c740-de19-4d4a-880e-edfa7c7c5cda}-myPipes.xml",
+      "dest": "%Skin%\\Titan\\myPipes.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{ad47186b-a9f8-4b70-b9f3-1d86205f4c71}-background.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\background.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{1391b457-bcd4-4d4e-9f0c-ba558d07529a}-background_focus.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\background_focus.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{c056642d-5a0d-414e-af6d-e023c4c892ff}-cursor0.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\cursor0.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{d09cdf96-dfb3-49ee-b067-fb039f13d985}-cursor1.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\cursor1.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{dabb2f41-cdb6-4ea3-b7c5-c311a695edac}-cursor2.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\cursor2.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{d74f708e-1f1e-4c51-88b7-17ec5e7de6de}-cursor3.PNG",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\cursor3.PNG",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{9bc7ab6f-9f25-485a-86e3-4afb65a22b84}-pipe_green_0.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_0.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{c7b62b3b-058f-457d-93c2-f1f49e249add}-pipe_green_1.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_1.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{0a7f4b7e-8cbe-43a6-b4ee-c6ae63bc8811}-pipe_green_10.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_10.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{3ba96e1d-3987-4646-acd9-969a54b3a0ff}-pipe_green_11.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_11.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{837047d0-d16f-4f04-8da8-d98496752aa7}-pipe_green_12.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_12.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{d1c190f4-b164-44bb-ad09-4a78d8a9ede8}-pipe_green_13.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_13.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{01829226-f8af-4e43-bf14-f4f00fb5ba67}-pipe_green_14.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_14.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{4c2e08fe-bccf-435b-b8de-6002dad9a3b7}-pipe_green_15.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_15.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{8956cf4c-1d6f-45bb-aaeb-93679b9d6f79}-pipe_green_2.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_2.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{efa844f9-c4a4-44be-940a-2dd24f2997aa}-pipe_green_3.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_3.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{bd47d633-4436-499a-81d3-5790438e9a42}-pipe_green_4.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_4.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{04389d35-8388-4953-a664-50e2d3ff6c37}-pipe_green_5.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_5.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{8053d31d-a2a5-4ffd-bb2f-7d38d42abb0e}-pipe_green_6.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_6.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{b66bfe98-8ada-4b12-a86c-9e8ee3ca1c32}-pipe_green_7.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_7.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{9844168b-f223-4aab-9be2-2b88fb618fd4}-pipe_green_8.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_8.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{dee3c8c2-6ae6-49c5-9121-fa14a6ae7c6c}-pipe_green_9.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_green_9.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{005df2cb-66b3-4b2a-8bcb-bf3728994a6e}-pipe_red_0.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_0.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{ae8ea3b4-2da3-4e57-b6c0-36d02172ec5e}-pipe_red_1.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_1.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{18b668e0-d022-420c-8555-a72222e6bd35}-pipe_red_10.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_10.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{6e3f7c6a-84b2-4e18-8499-03c407e04a0b}-pipe_red_11.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_11.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{e1989f71-1bf8-463c-89ac-d51b02c28e57}-pipe_red_12.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_12.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{b3e9acf8-bf5c-4f8a-9fd0-dd22b95f574f}-pipe_red_13.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_13.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{29a54b3f-e524-4ede-9b4c-48275c566a35}-pipe_red_14.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_14.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{73a5c0a3-f23a-46ea-ab26-69508f2fc816}-pipe_red_15.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_15.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{b9078784-4fdc-4e6d-beeb-6d841c7737a1}-pipe_red_2.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_2.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{ccbc9194-26e0-4620-b5cd-d76597e35ea3}-pipe_red_3.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_3.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{7e0a285d-8fcb-42de-96d5-ee956967042d}-pipe_red_4.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_4.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{cde730e0-bb7f-43e1-8046-358a1a66c519}-pipe_red_5.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_5.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{0b89d81d-4c46-4ac3-82b4-f2693a012340}-pipe_red_6.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_6.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{b5cf30bb-7dc2-4de2-b289-135511854957}-pipe_red_7.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_7.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{879c106f-cdbd-4444-9a84-0c321b1c52f0}-pipe_red_8.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_8.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{558a8abb-0ea6-49e4-9f98-3f0ec6f3dcf7}-pipe_red_9.png",
+      "dest": "%Skin%\\Titan\\Media\\Pipes\\pipe_red_9.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{730acde5-dddb-450d-8755-469dcf1119c3}-Pipes.Beep.wav",
+      "dest": "%Skin%\\Titan\\Sounds\\Pipes.Beep.wav",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{40ae2c63-5b90-4b8b-b22a-e23af6eb33de}-Pipes.GameOver.wav",
+      "dest": "%Skin%\\Titan\\Sounds\\Pipes.GameOver.wav",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{c2008a1b-349d-4bca-8867-7318bf4e161f}-Pipes.Won.wav",
+      "dest": "%Skin%\\Titan\\Sounds\\Pipes.Won.wav",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{0e4189db-df92-4d64-8cd4-4c35f3dfa39b}-hover_pipes.png",
+      "dest": "%Skin%\\Titan\\Media\\hover_pipes.png",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "Skins/aMPed/myPipes.xml",
+      "dest": "%Skin%\\aMPed\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\aMPed\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\aMPed\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\aMPed\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\aMPed\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\hover_pipes.png",
+      "dest": "%Skin%\\aMPed\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/myPipes.xml",
+      "dest": "%Skin%\\Apollo\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Apollo\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Apollo\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Apollo\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Apollo\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Apollo\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/myPipes.xml",
+      "dest": "%Skin%\\Ares\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Ares\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Ares\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Ares\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Ares\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Ares\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/myPipes.xml",
+      "dest": "%Skin%\\Athena\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Athena\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Athena\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Athena\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Athena\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Athena\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/myPipes.xml",
+      "dest": "%Skin%\\Avallanche\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Avallanche\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Avallanche\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Avallanche\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Avallanche\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Avallanche\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/myPipes.xml",
+      "dest": "%Skin%\\Avalon\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Avalon\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Avalon\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Avalon\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Avalon\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Avalon\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/myPipes.xml",
+      "dest": "%Skin%\\Backdrop\\myPipes.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/myPipes.xml",
+      "dest": "%Skin%\\Black & White 1080\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Black & White 1080\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Black & White 1080\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Black & White 1080\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/myPipes.xml",
+      "dest": "%Skin%\\Black Glass\\myPipes.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/myPipes.xml",
+      "dest": "%Skin%\\CLR\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\CLR\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\CLR\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\CLR\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\CLR\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\hover_pipes.png",
+      "dest": "%Skin%\\CLR\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/myPipes.xml",
+      "dest": "%Skin%\\DefaultWideHD\\myPipes.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/myPipes.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Fidelity 1.4\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Fidelity 1.4\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Fidelity 1.4\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/myPipes.xml",
+      "dest": "%Skin%\\Frames\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Frames\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Frames\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Frames\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Frames\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Frames\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/myPipes.xml",
+      "dest": "%Skin%\\LCARS\\myPipes.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/myPipes.xml",
+      "dest": "%Skin%\\Maya\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Maya\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Maya\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Maya\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Maya\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Maya\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/myPipes.xml",
+      "dest": "%Skin%\\MayaHD\\myPipes.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/myPipes.xml",
+      "dest": "%Skin%\\mustayaluca\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\mustayaluca\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\mustayaluca\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\mustayaluca\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\hover_pipes.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/myPipes.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\myPipes.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/myPipes.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\myPipes.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/myPipes.xml",
+      "dest": "%Skin%\\Reflex\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Reflex\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Reflex\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Reflex\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Reflex\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Reflex\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/myPipes.xml",
+      "dest": "%Skin%\\StreamedMP\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\StreamedMP\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\StreamedMP\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\StreamedMP\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media\\hover_pipes.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/myPipes.xml",
+      "dest": "%Skin%\\TITANIUS\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\TITANIUS\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\TITANIUS\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\TITANIUS\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media\\hover_pipes.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/myPipes.xml",
+      "dest": "%Skin%\\Xface\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Xface\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Xface\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Xface\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Xface\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Xface\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/myPipes.xml",
+      "dest": "%Skin%\\XFactor\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\XFactor\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\XFactor\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\XFactor\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\XFactor\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\hover_pipes.png",
+      "dest": "%Skin%\\XFactor\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/myPipes.xml",
+      "dest": "%Skin%\\Xtreme\\myPipes.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\background.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\background.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\background_focus.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\background_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\cursor0.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\cursor0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\cursor1.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\cursor1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\cursor2.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\cursor2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\cursor3.PNG",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\cursor3.PNG",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_0.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_1.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_10.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_11.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_12.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_13.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_14.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_15.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_2.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_3.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_4.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_5.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_6.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_7.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_8.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_green_9.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_green_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_0.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_1.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_10.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_10.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_11.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_11.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_12.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_13.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_13.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_14.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_14.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_15.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_15.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_2.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_3.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_4.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_5.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_6.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_7.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_7.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_8.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_8.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Pipes\\pipe_red_9.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Pipes\\pipe_red_9.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Sounds\\Pipes.Beep.wav",
+      "dest": "%Skin%\\Xtreme\\Sounds\\Pipes.Beep.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Sounds\\Pipes.GameOver.wav",
+      "dest": "%Skin%\\Xtreme\\Sounds\\Pipes.GameOver.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Sounds\\Pipes.Won.wav",
+      "dest": "%Skin%\\Xtreme\\Sounds\\Pipes.Won.wav",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\hover_pipes.png",
+      "dest": "%Skin%\\Xtreme\\Media\\hover_pipes.png",
+      "update": "NeverOverwrite"
+    }
+  ]
+}

@@ -7,8 +7,13 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/MyPipes.mpe1` - install it from MediaPortal Configuration via
-*Extensions -> File -> Install package*.
+Ready-made package: `dist/MyPipes-0.1.2.0.mpe1` - install it from MediaPortal Configuration via
+*Extensions -> File -> Install package*. The package installs only `Pipes.dll`.
+
+## Skins
+
+The package no longer bundles `%Skin%` layouts. The maintained MediaPortal 1.39 skin packages
+own `myPipes.xml` and the `Media\Pipes` assets.
 
 ## Building
 
@@ -25,6 +30,7 @@ msbuild Pipes/Pipes.csproj /t:Rebuild /p:Configuration=Release /p:Platform=AnyCP
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
 * 0.1.0.3: replaced legacy Blue3 `font16` with `TitanLight16` in the Titan skin XML
+* 0.1.2.0: removed the bundled per-skin layouts/media (`Skins/` tree, 824 `%Skin%` entries); the maintained skins ship `myPipes.xml`
 * window 426144 opens and renders the 3x2 pipe board, tile cursor, level/moves/score panel in the MediaPortal 1.39 Titan test client
 * package passes release preflight and portable client smoke test
 
